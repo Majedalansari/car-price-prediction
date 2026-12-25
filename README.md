@@ -1,10 +1,19 @@
-# Car Price Prediction
-
-A Machine Learning project that predicts used car selling prices using Linear Regression.
+# 🚗 Car Price Prediction Using Machine Learning
 
 ## Project Overview
 
-The goal of this project is to build a regression model that can predict the selling price of a used car based on several features such as year, present price, kilometers driven, fuel type, seller type, transmission, and ownership history.
+A Machine Learning project that predicts used car selling prices using Linear Regression and Random Forest Regression.
+
+## Dataset
+
+- 301 used car records
+- Manufacturing year
+- Present price
+- Kilometers driven
+- Fuel type
+- Seller type
+- Transmission
+- Ownership history
 
 ## Technologies Used
 
@@ -15,29 +24,34 @@ The goal of this project is to build a regression model that can predict the sel
 - Scikit-learn
 - Google Colab
 
-## Machine Learning Model
+## Machine Learning Models
 
-Linear Regression
+- Linear Regression
+- Random Forest Regression
 
 ## Model Performance
 
-- R² Score: 0.849
-- MAE: 1.216
-- MSE: 3.479
-- RMSE: 1.865
+| Model | R² Score | MAE | RMSE |
+|---|---:|---:|---:|
+| Linear Regression | 0.8490 | 1.2162 | 1.8652 |
+| Random Forest | 0.9662 | 0.5873 | 0.8825 |
 
-## Project Workflow
+## Key Improvements
 
-1. Load the dataset
-2. Explore and understand the data
-3. Check for missing values
-4. Preprocess categorical features
-5. Split the data into training and testing sets
-6. Train the Linear Regression model
-7. Make predictions
-8. Evaluate the model
-9. Visualize actual vs predicted prices
+- Improved R² score from 0.8490 to 0.9662.
+- Reduced RMSE by approximately 52.7%.
+- Reduced prediction errors.
+- No negative prices predicted by Random Forest on the test set.
+
+## Project Files
+
+- [Original Model](Car_Price_Prediction.ipynb)
+- [Improved Model V2](Car_Price_Prediction_V2.ipynb)
 
 ## Conclusion
 
-The Linear Regression model achieved an R² score of approximately 0.85 on the test set, showing that the model captures a substantial portion of the variation in used car selling prices.
+Random Forest outperformed Linear Regression on the current test set and was selected as the better-performing model for this project.
+
+## Author
+
+Majed Alansari
